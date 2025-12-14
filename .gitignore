@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Build
+build/
+dist/
+*.spec
+# Keeping .spec might be desired, but often for clean repos the user might regenerate it. 
+# However, usually manual edits are made to specs. 
+# I will NOT ignore .spec based on my thought process in the plan, 
+# BUT the plan text I wrote said: "I will keep .spec commented out or included if it's custom... I'll keep .spec in the repo". 
+# So I will NOT include *.spec in this file, or I will comment it out.
+# *.spec
+
+# PyInstaller
+*.manifest
+
+# Executables
+*.exe
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# FFmpeg assets (user should download these or use the setup script)
+assets/ffmpeg.exe
+assets/ffprobe.exe
+
+# Temporary files
+ffmpeg_temp/
+*.log
